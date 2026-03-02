@@ -1,10 +1,8 @@
 {
   "appName": {
-    "message": "LinguaFlow",
-    "description": "Name of the extension"
+    "message": "LinguaFlow - Bilingual Web & PDF Translator"
   },
   "appDesc": {
-    "message": "Bilingual reading and translation assistant for web pages, PDFs, and images.",
-    "description": "Short summary of the extension"
+    "message": "Open-source bilingual translator for web pages, images, and PDFs via AI engines (OpenAI, Claude) and local offline modes."
   }
 }
